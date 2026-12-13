@@ -8,4 +8,4 @@ I know it sounds crazy, but I'm serious.
 
 <hr>
 
-[![trophy](https://github-profile-trophy-five-hazel.vercel.app/?username=vebbersik&v=4)](https://github.com/ryo-ma/github-profile-trophy)
+[![trophy](https://github-profile-trophy-five-hazel.vercel.app/?username=vebbersik&theme=darkhub&no-bg=true&margin-w=10))](https://github.com/ryo-ma/github-profile-trophy)
