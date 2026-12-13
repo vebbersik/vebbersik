@@ -1,8 +1,8 @@
 <img src="header.png" alt="Приветствие">
+![](https://komarev.com/ghpvc/?username=vebbersik)
 
 <hr>
 
-![](https://komarev.com/ghpvc/?username=vebbersik)
 ![C++ programmer](https://img.shields.io/badge/c%2B%2B_programmer-%2300599C.svg?style=for-the-badge&logo=cplusplus&logoColor=white)
 ### I'm building a custom namespace in C++
 I know it sounds crazy, but I'm serious.
