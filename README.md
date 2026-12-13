@@ -9,3 +9,5 @@ I know it sounds crazy, but I'm serious.
 <hr>
 
 [![trophy](https://github-profile-trophy-five-hazel.vercel.app/?username=vebbersik&theme=darkhub&no-bg=true&margin-w=10))](https://github.com/ryo-ma/github-profile-trophy)
+
+![Jokes Card](https://readme-jokes.vercel.app/api)
